@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🌱 Monitor de Planta</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🌱 Monitor de Mi Planta</h1>
+            <p class="subtitle">Sistema de monitoreo inteligente</p>
+        </header>
+
+        <div class="main-content">
+            <!-- Ilustración de la planta -->
+            <div class="plant-section">
+                <div class="plant-container">
+                    <div class="plant">
+                        <div class="pot">
+                            <div class="pot-top"></div>
+                            <div class="pot-body"></div>
+                        </div>
+                        <div class="stem"></div>
+                        <div class="leaf leaf-1"></div>
+                        <div class="leaf leaf-2"></div>
+                        <div class="leaf leaf-3"></div>
+                    </div>
+                </div>
+                <div class="status-indicator">
+                    <div class="status-dot" id="statusDot"></div>
+                    <span id="statusText">Esperando datos...</span>
+                </div>
+            </div>
+
+            <!-- Valores actuales -->
+            <div class="current-values">
+                <div class="value-card temperature">
+                    <div class="value-icon">🌡️</div>
+                    <div class="value-content">
+                        <h3>Temperatura</h3>
+                        <p class="value" id="currentTemp">--</p>
+                        <p class="unit">°C</p>
+                    </div>
+                </div>
+                <div class="value-card humidity">
+                    <div class="value-icon">💧</div>
+                    <div class="value-content">
+                        <h3>Humedad</h3>
+                        <p class="value" id="currentHum">--</p>
+                        <p class="unit">%</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Gráficas -->
+            <div class="charts-section">
+                <div class="chart-container">
+                    <h2>📊 Temperatura en el Tiempo</h2>
+                    <canvas id="tempChart"></canvas>
+                </div>
+                <div class="chart-container">
+                    <h2>📊 Humedad en el Tiempo</h2>
+                    <canvas id="humChart"></canvas>
+                </div>
+            </div>
+
+            <!-- Área de consejos -->
+            <div class="advice-section">
+                <h2>💡 Consejos para tu Planta</h2>
+                <div class="advice-card" id="adviceCard">
+                    <div class="advice-icon">🌱</div>
+                    <p class="advice-text" id="adviceText">
+                        Esperando datos del sensor para darte consejos personalizados...
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <footer>
+            <p>Última actualización: <span id="lastUpdate">--</span></p>
+        </footer>
+    </div>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
+
